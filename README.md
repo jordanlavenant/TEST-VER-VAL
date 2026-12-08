@@ -1,19 +1,30 @@
-# Comment utiliser
+# TPs de Test, Vérification et Validation
 
-## Créer l'environnement virtuel
+LAVENANT Jordan - APP4 IIM avec _BENJAMIN Thibaut_
+
+## Prérequis
+
+- nix
+- Python 3.12
+
+## Lancer l'environnement de développement
 
 ```bash
-python3 -m venv venv
+nix develop
 ```
 
-## Activer l'environnement virtuel
+## Quitter l'environnement de développement
 
 ```bash
-source venv/bin/activate
+exit
 ```
 
-## Désactiver l'environnement virtuel
+Ou `Ctrl+D` pour quitter l'environnement de développement.
+
+## Lancer un fichier Python
+
+Lancer en CLI le fichier Python pour bénéficier des dépendances installées dans l'environnement de développement.
 
 ```bash
-deactivate
+python3 <nom_du_fichier>.py
 ```
