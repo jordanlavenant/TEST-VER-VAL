@@ -1,3 +1,8 @@
 .hypothesis/
-venv/
 __pycache__/
+build/
+dist/
+
+*.out
+*.out.e-acsl
+*.instr.c
