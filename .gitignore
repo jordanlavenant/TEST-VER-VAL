@@ -2,6 +2,8 @@
 __pycache__/
 build/
 dist/
+.frama-c
+.frama-c-gui.local
 
 *.out
 *.out.e-acsl
